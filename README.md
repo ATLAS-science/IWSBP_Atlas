@@ -1,6 +1,6 @@
 # IWSBP Authors Atlas
 
-**Open the atlas: https://zebozebo702.github.io/IWSBP_Atlas/**
+**Open the atlas: https://atlas-science.github.io/IWSBP_Atlas/**
 
 A map of the people of the **International Workshop on Boolean Problems (IWSBP)**,
 held every two years since 1994: in Freiberg (Saxony, Germany) until 2016, in Bremen since 2018.
@@ -76,7 +76,7 @@ a pull request that adds a line to `data/people.yaml`.
 ## One of several conference atlases
 
 This atlas is built with the same tools and the same data format as the
-[IWLS Authors Atlas](https://github.com/ZeboZebo702/IWLS_ATLAS). Every build also writes
+[IWLS Authors Atlas](https://github.com/ATLAS-science/IWLS_ATLAS). Every build also writes
 [`docs/exchange.json`](docs/exchange.json) in the shared format described in
 [`CONFERENCE-ATLAS.md`](CONFERENCE-ATLAS.md), so that a combined atlas can follow one person
 across conferences.

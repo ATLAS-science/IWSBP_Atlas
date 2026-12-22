@@ -4,8 +4,8 @@ id: iwsbp                      # short id, lower case; ids of papers start with 
 short: IWSBP                   # short name shown on the page
 name: International Workshop on Boolean Problems
 edition_word: workshop         # "workshop" or "symposium" or "conference"
-repo: https://github.com/ZeboZebo702/IWSBP_Atlas
-site: https://zebozebo702.github.io/IWSBP_Atlas/
+repo: https://github.com/ATLAS-science/IWSBP_Atlas
+site: https://atlas-science.github.io/IWSBP_Atlas/
 intro: >-
   Every circle is a person who wrote at least one paper, gave a talk or chaired a session at the
   International Workshop on Boolean Problems (IWSBP), held every two years since 1994: in Freiberg
